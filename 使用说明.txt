@@ -1,0 +1,13 @@
+传送木碑 · Minecraft 1.20.4 Fabric · 非官方本地补丁
+
+1. 准备 Python 3.9 或更高版本并完整解压本文件夹。
+2. 从 https://modrinth.com/mod/waystones/version/PLcsWEIi 获取 Waystones 16.0.5 原包。
+3. 在 Windows 将原包拖到 patch.cmd。也可以在补丁目录运行下面的命令。
+   python patch.py "waystones-fabric-1.20.4-16.0.5.jar"
+4. 退出游戏并备份存档。把生成的 waystones-fabric-1.20.4-16.0.5-wood.jar 放进 mods，移走该目录中的旧 Waystones，只保留一份。同时保留匹配的 Fabric API 和 Balm。
+5. 客户端和服务器请使用相同版本。保留原始存档备份，回退时一并还原。
+
+此补丁不联网，也不自动改动原始 JAR 或游戏目录。请勿把 ZIP 本身放进 mods。
+原版 Waystones 由 BlayTheNinth / Twelve Iterations 制作，保留所有权利。
+本项目为非官方修改。请勿公开转载原版或生成的修改版 JAR。
+作者的分发说明见 https://mods.twelveiterations.com/permissions

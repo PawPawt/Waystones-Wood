@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "L": {
+      "tag": "minecraft:logs"
+    },
+    "E": {
+      "item": "minecraft:ender_pearl"
+    }
+  },
+  "pattern": [
+    "PEP",
+    "ELE",
+    "PEP"
+  ],
+  "result": {
+    "item": "waystones:wooden_warp_stone",
+    "count": 1
+  }
+}

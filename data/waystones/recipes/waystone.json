@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "L": {
+      "tag": "minecraft:logs"
+    },
+    "W": {
+      "item": "waystones:wooden_warp_stone"
+    }
+  },
+  "pattern": [
+    " P ",
+    "PWP",
+    "LLL"
+  ],
+  "result": {
+    "item": "waystones:waystone",
+    "count": 1
+  }
+}

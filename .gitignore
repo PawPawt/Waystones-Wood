@@ -1,0 +1,9 @@
+*.jar
+*.class
+__pycache__/
+.check/
+build/
+.venv/
+node_modules/
+.DS_Store
+Thumbs.db
